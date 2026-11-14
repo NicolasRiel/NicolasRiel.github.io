@@ -39,6 +39,38 @@ Riel, Nicolas, Weller, Owen M., Soderman, Caroline R., Costa, Elisa O., Morris, 
 
 {% endraw %}
 
+## [https://doi.org/10.1029/2026JB035547](#https://doi.org/10.1029/2026JB035547)
+
+Liu, Hao, Sun, Baolu, Kaus, Boris J. P., Spang, Arne, Riel, Nicolas, Yang, Jianfeng, and Zhao, Liang, "**Gravity-Driven Settling of a Dense Melt Core: A Plausible Mechanism for Decadal Subsidence at Changbaishan Volcano**," *Journal of Geophysical Research: Solid Earth*, Vol. 131, No. 11, 2026, e2026JB035547. <a href='https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2026JB035547' target='_blank'><i class='fas fa-fw fa-link'></i></a> <a href='https://doi.org/10.1029/2026JB035547' target='_blank'><i class='ai ai-fw ai-doi' style='color: {{ page.doi-color }}'></i></a>
+
+**Abstract:**
+
+   Abstract Volcanic surface deformation is a primary indicator of subsurface magmatic processes, yet the mechanisms driving subsidence following periods of unrest in the absence of eruption remain debated. Changbaishan volcano, which has exhibited decadal subsidence since its 2002–2005 unrest episode, exemplifies this problem. Here, we integrate Interferometric Synthetic Aperture Radar observations with three-dimensional thermo-mechanical modeling constrained by gravity, seismic, and magnetotelluric data to examine a possible gravity-driven mechanism. Our results indicate that the observed subsidence is best reproduced by the gravitational settling of a dense, mafic melt core embedded within a shallow, lower-density felsic mush reservoir within the tested model framework. The preferred model reproduces the observed deformation magnitude and is consistent with the spatial association among subsidence, relatively high gravity anomalies, and high-conductivity anomalies. These results suggest that post-unrest subsidence at Changbaishan can be attributed to negative buoyancy resulting from internal density heterogeneity, while alternative or mixed mechanisms cannot be fully excluded. Similar associations among subsidence, gravity anomalies and conductive or low-velocity structures at volcanoes such as Askja and Aluto provide potential analogs for future testing of this mechanism.
+
+[](#https://doi.org/10.1029/2026JB035547Bib)
+**BibTeX entry:**
+
+{% raw %}
+
+```bibtex
+@ARTICLE {https://doi.org/10.1029/2026JB035547,
+    author = {Liu, Hao and Sun, Baolu and Kaus, Boris J. P. and Spang, Arne and Riel, Nicolas and Yang, Jianfeng and Zhao, Liang},
+    title = {Gravity-Driven Settling of a Dense Melt Core: A Plausible Mechanism for Decadal Subsidence at Changbaishan Volcano},
+    journal = {Journal of Geophysical Research: Solid Earth},
+    volume = {131},
+    number = {11},
+    pages = {e2026JB035547},
+    doi = {https://doi.org/10.1029/2026JB035547},
+    url = {https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2026JB035547},
+    eprint = {https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB035547},
+    note = {e2026JB035547 2026JB035547},
+    abstract = {Abstract Volcanic surface deformation is a primary indicator of subsurface magmatic processes, yet the mechanisms driving subsidence following periods of unrest in the absence of eruption remain debated. Changbaishan volcano, which has exhibited decadal subsidence since its 2002–2005 unrest episode, exemplifies this problem. Here, we integrate Interferometric Synthetic Aperture Radar observations with three-dimensional thermo-mechanical modeling constrained by gravity, seismic, and magnetotelluric data to examine a possible gravity-driven mechanism. Our results indicate that the observed subsidence is best reproduced by the gravitational settling of a dense, mafic melt core embedded within a shallow, lower-density felsic mush reservoir within the tested model framework. The preferred model reproduces the observed deformation magnitude and is consistent with the spatial association among subsidence, relatively high gravity anomalies, and high-conductivity anomalies. These results suggest that post-unrest subsidence at Changbaishan can be attributed to negative buoyancy resulting from internal density heterogeneity, while alternative or mixed mechanisms cannot be fully excluded. Similar associations among subsidence, gravity anomalies and conductive or low-velocity structures at volcanoes such as Askja and Aluto provide potential analogs for future testing of this mechanism.},
+    year = {2026}
+}
+```
+
+{% endraw %}
+
 ## [magrini2026toba](#magrini2026toba)
 
 Magrini, F., De Siena, L., Forni, F., Diaferia, G., Riel, Nicolas, and Kaus, B. J. P., "**Petroseismic evidence for eruptible magma underneath Toba**," *Science (accepted)*, 2026.
