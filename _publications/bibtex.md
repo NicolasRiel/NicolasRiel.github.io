@@ -7,6 +7,35 @@ doi-color: '#fcab22'
 acrobat-color: '#f70e0c'
 blogger-color: '#F37100'
 ---
+## [Wang2026](#Wang2026)
+
+Wang, Honghui, Ma, Xinghua, Riel, Nicolas, Mao, Jingwen, Xie, Guiqing, and Yakymchuk, Chris, "**Thick crust is not required for adakite-like magmas and porphyry deposits**," *Communications Earth & Environment*, December 2026. <a href='https://doi.org/10.1038/s43247-026-04257-6' target='_blank'><i class='fas fa-fw fa-link'></i></a> <a href='https://dx.doi.org/10.1038/s43247-026-04257-6' target='_blank'><i class='ai ai-fw ai-doi' style='color: {{ page.doi-color }}'></i></a>
+
+**Abstract:**
+
+   Adakite-like rocks are geochemically distinctive intermediate-felsic igneous rocks widely distributed along convergent plate margins. They have attracted considerable attention in solid Earth sciences owing to their significant implications for geodynamics and porphyry mineralization. However, the controls on adakite-like signatures in magmas and the mechanisms make them fertile for porphyry mineralization remain controversial. Here, we integrate phase equilibrium modeling with geochemical observations from natural samples to evaluate the roles of pressure, temperature, water content, oxygen fugacity, and source composition in generating adakite-like magmas, and to assess the validity and applicability of geochemical proxy for crustal thickness reconstruction. Our findings suggest that the formation of adakite-like rocks and associated porphyry deposits does not necessarily require an unusually thick crust ($geq$50 km), as traditionally thought. We show that whole-rock K$_2$O/Na$_2$O, Sr/Y, and La/Yb ratios reflect the combined effects of source composition, pressure, temperature, water content, and redox conditions, rather than pressure alone. Furthermore, source oxidation is a prerequisite for porphyry deposit formation, whereas moderately hydrous conditions are optimal for generating fertile magmas, with a thick crust being beneficial but not essential. This work highlights the non-uniqueness of geochemical proxies in reconstructing crustal thickness and emphasizes the importance of source fertility in porphyry deposit generation.
+
+[](#Wang2026Bib)
+**BibTeX entry:**
+
+{% raw %}
+
+```bibtex
+@ARTICLE {Wang2026,
+      author    = {Wang, Honghui and Ma, Xinghua and Riel, Nicolas and Mao, Jingwen and Xie, Guiqing and Yakymchuk, Chris},
+      title     = {Thick crust is not required for adakite-like magmas and porphyry deposits},
+      journal   = {Communications Earth \& Environment},
+      year      = {2026},
+      month     = dec,
+      issn      = {2662-4435},
+      doi       = {10.1038/s43247-026-04257-6},
+      url       = {https://doi.org/10.1038/s43247-026-04257-6},
+      abstract  = {Adakite-like rocks are geochemically distinctive intermediate-felsic igneous rocks widely distributed along convergent plate margins. They have attracted considerable attention in solid Earth sciences owing to their significant implications for geodynamics and porphyry mineralization. However, the controls on adakite-like signatures in magmas and the mechanisms make them fertile for porphyry mineralization remain controversial. Here, we integrate phase equilibrium modeling with geochemical observations from natural samples to evaluate the roles of pressure, temperature, water content, oxygen fugacity, and source composition in generating adakite-like magmas, and to assess the validity and applicability of geochemical proxy for crustal thickness reconstruction. Our findings suggest that the formation of adakite-like rocks and associated porphyry deposits does not necessarily require an unusually thick crust ($\geq$50 km), as traditionally thought. We show that whole-rock K$_2$O/Na$_2$O, Sr/Y, and La/Yb ratios reflect the combined effects of source composition, pressure, temperature, water content, and redox conditions, rather than pressure alone. Furthermore, source oxidation is a prerequisite for porphyry deposit formation, whereas moderately hydrous conditions are optimal for generating fertile magmas, with a thick crust being beneficial but not essential. This work highlights the non-uniqueness of geochemical proxies in reconstructing crustal thickness and emphasizes the importance of source fertility in porphyry deposit generation.}
+}
+```
+
+{% endraw %}
+
 ## [https://doi.org/10.1029/2025GC012877](#https://doi.org/10.1029/2025GC012877)
 
 Riel, Nicolas, Weller, Owen M., Soderman, Caroline R., Costa, Elisa O., Morris, Matthew C., Moulas, Evangelos, and Kaus, Boris J. P., "**Thermodynamic Modeling of Lithium Enrichment During Partial Melting: The Importance of Partition Coefficients**," *Geochemistry, Geophysics, Geosystems*, Vol. 27, No. 7, 2026, e2025GC012877. <a href='https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2025GC012877' target='_blank'><i class='fas fa-fw fa-link'></i></a> <a href='https://doi.org/10.1029/2025GC012877' target='_blank'><i class='ai ai-fw ai-doi' style='color: {{ page.doi-color }}'></i></a>
