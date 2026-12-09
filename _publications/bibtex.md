@@ -100,22 +100,23 @@ Liu, Hao, Sun, Baolu, Kaus, Boris J. P., Spang, Arne, Riel, Nicolas, Yang, Jian
 
 {% endraw %}
 
-## [magrini2026toba](#magrini2026toba)
+## [magrini2026petroseismic](#magrini2026petroseismic)
 
-Magrini, F., De Siena, L., Forni, F., Diaferia, G., Riel, Nicolas, and Kaus, B. J. P., "**Petroseismic evidence for eruptible magma underneath Toba**," *Science (accepted)*, 2026.
+Magrini, F, De Siena, L, Forni, F, Diaferia, G, Riel, N, and Kaus, BJP, "**Petroseismic evidence for eruptible magma underneath Toba**," *Science*, 2026, eaeg9760.
 
-[](#magrini2026tobaBib)
+[](#magrini2026petroseismicBib)
 **BibTeX entry:**
 
 {% raw %}
 
 ```bibtex
-@ARTICLE {magrini2026toba,
-      title={Petroseismic evidence for eruptible magma underneath {T}oba},
-      author={Magrini, F. and De Siena, L. and Forni, F. and Diaferia, G. and Riel, Nicolas and Kaus, B. J. P.},
-      journal={Science (accepted)},
-      note={accepted},
-      year={2026}
+@ARTICLE {magrini2026petroseismic,
+      title={Petroseismic evidence for eruptible magma underneath Toba},
+      author={Magrini, F and De Siena, L and Forni, F and Diaferia, G and Riel, N and Kaus, BJP},
+      journal={Science},
+      pages={eaeg9760},
+      year={2026},
+      publisher={American Association for the Advancement of Science}
 }
 ```
 
